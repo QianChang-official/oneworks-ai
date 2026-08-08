@@ -63,7 +63,7 @@
     "esbuild-register": "^3.6.0",
     "eslint": "^9.38.0",
     "typescript": "^5.9.3",
-    "vitest": "^2.0.5"
+    "vitest": "^4.1.10"
   },
   "pnpm": {
     "overrides": {
